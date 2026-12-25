@@ -1,0 +1,389 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Fredoka', sans-serif;
+  background: #fff0a8;
+  color: #24134a;
+  overflow-x: hidden;
+}
+
+.top-strip {
+  background: #ff4c91;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero {
+  min-height: 90vh;
+  padding: 80px 20px;
+  text-align: center;
+  background: #8c55f6;
+  color: white;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "✦";
+  position: absolute;
+  font-size: 150px;
+  color: #ffe35c;
+  opacity: .7;
+}
+.hero::before { top: 20px; left: 5%; }
+.hero::after { bottom: 10px; right: 5%; }
+
+.eyebrow, .mini-label {
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: clamp(65px, 13vw, 130px);
+  line-height: .9;
+  margin: 25px 0;
+  color: #ffe45d;
+  text-shadow: 6px 7px #ff438b;
+  transform: rotate(-3deg);
+}
+
+.hero h1 span { color: white; }
+
+.name-tag {
+  background: #ff4c91;
+  padding: 12px 35px;
+  border: 3px solid white;
+  border-radius: 50px;
+  font-size: 23px;
+  font-weight: 700;
+  transform: rotate(2deg);
+}
+
+.hero-text {
+  max-width: 520px;
+  margin: 25px auto;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.funky-btn, .whatsapp-btn {
+  display: inline-block;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  background: #ffe45d;
+  color: #24134a;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 0 6px 0 #24134a;
+  transition: .2s;
+}
+
+.funky-btn:hover, .whatsapp-btn:hover {
+  transform: translateY(-4px) rotate(-2deg);
+  box-shadow: 0 10px 0 #24134a;
+}
+
+.scroll { margin-top: 50px; letter-spacing: 3px; }
+
+.sticker {
+  position: absolute;
+  font-size: 65px;
+  color: #ffe45d;
+}
+.star { top: 18%; left: 12%; }
+.smile { bottom: 18%; right: 12%; }
+
+.section {
+  padding: 85px 20px;
+  text-align: center;
+}
+
+.intro { background: #ffdc53; }
+.intro h2, .section h2 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: clamp(38px, 8vw, 70px);
+  margin: 20px 0;
+}
+
+.intro p, .rsvp-section p, .surprise-section p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.invite { background: #ff73a8; }
+
+.ticket {
+  max-width: 700px;
+  margin: auto;
+  background: #fff9dc;
+  border: 4px dashed #24134a;
+  border-radius: 25px;
+  overflow: hidden;
+  transform: rotate(-1deg);
+  box-shadow: 12px 12px 0 #24134a;
+}
+
+.ticket-top, .ticket-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 22px;
+  background: #ffe45d;
+  font-weight: 700;
+  letter-spacing: 2px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ticket-main { padding: 40px 25px; }
+
+.ticket-main h2 {
+  font-family: 'Luckiest Guy', cursive;
+  font-size: clamp(35px, 7vw, 65px);
+  line-height: 1.1;
+  color: #8c55f6;
+}
+.ticket-main h2 span { color: #ff4c91; }
+
+.ticket-main > p:not(.mini-label) {
+  margin: 20px auto;
+  max-width: 480px;
+  line-height: 1.6;
+}
+
+.ticket-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.ticket-details div {
+  background: #ffdc53;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.ticket-details small, .ticket-details strong {
+  display: block;
+}
+.ticket-details small { font-weight: 700; margin-bottom: 7px; }
+.venue-detail { grid-column: 1 / -1; }
+
+.count-section { background: #8c55f6; color: white; }
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 35px auto;
+}
+
+.countdown div {
+  background: #ffe45d;
+  color: #24134a;
+  width: 115px;
+  padding: 20px 8px;
+  border-radius: 20px;
+  box-shadow: 5px 5px 0 #ff4c91;
+}
+
+.countdown strong, .countdown span { display: block; }
+.countdown strong { font-size: 38px; }
+.countdown span { font-size: 12px; font-weight: 700; }
+
+.calendar-section { background: #b8f4d0; }
+
+.calendar-card {
+  background: white;
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 22px;
+  border: 4px solid #24134a;
+  border-radius: 20px;
+  box-shadow: 8px 8px 0 #24134a;
+}
+
+.calendar-heading {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.calendar-grid span {
+  padding: 9px 2px;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+.calendar-grid .day-name {
+  font-weight: 700;
+  color: #8c55f6;
+}
+
+.calendar-grid .event-day {
+  background: #ff4c91;
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 3px 0 #24134a;
+}
+
+.calendar-section .funky-btn { margin-top: 15px; }
+
+.location-section { background: #ffdc53; }
+
+.location-card {
+  max-width: 500px;
+  margin: auto;
+  padding: 35px 20px;
+  border: 4px solid #24134a;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 9px 9px 0 #ff4c91;
+}
+
+.location-icon { font-size: 50px; }
+.location-card h3 { font-size: 25px; margin: 12px; }
+.location-card p { margin-bottom: 25px; }
+
+.rsvp-section {
+  background: #ff4c91;
+  color: white;
+}
+.whatsapp-btn {
+  background: #b8f4d0;
+  margin-top: 25px;
+}
+
+.message-section { background: #ffe9a1; }
+
+.message-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border: 3px dashed #8c55f6;
+  border-radius: 25px;
+  font-size: 19px;
+  line-height: 1.8;
+  transform: rotate(1deg);
+}
+
+.memory-section { background: #b8f4d0; }
+
+.photo-frame {
+  width: min(85%, 350px);
+  margin: 30px auto;
+  padding: 12px;
+  background: white;
+  border: 4px solid #24134a;
+  border-radius: 20px;
+  transform: rotate(-3deg);
+  box-shadow: 8px 8px 0 #ff4c91;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.surprise-section {
+  background: #8c55f6;
+  color: white;
+}
+
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  background: #24134a;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+footer p { margin-top: 12px; }
+
+.confetti {
+  position: fixed;
+  top: -15px;
+  z-index: 9999;
+  pointer-events: none;
+  font-size: 22px;
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(700deg); opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .section { padding: 65px 16px; }
+  .ticket { transform: none; }
+  .ticket-details { grid-template-columns: 1fr; }
+  .venue-detail { grid-column: auto; }
+  .countdown { gap: 10px; }
+  .countdown div { width: 43%; }
+  .calendar-card { padding: 14px; }
+  .calendar-grid { gap: 4px; }
+  .calendar-grid span { padding: 8px 1px; }
+}
+/* BACKGROUND MUSIC BUTTON */
+
+.music-control {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10000;
+
+  background: #ffe45d;
+  color: #24134a;
+
+  border: 3px solid #24134a;
+  border-radius: 50px;
+
+  padding: 13px 18px;
+
+  font-family: 'Fredoka', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  box-shadow: 4px 4px 0 #ff4c91;
+  transition: 0.3s;
+}
+
+.music-control:hover {
+  transform: scale(1.08);
+}
